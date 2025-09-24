@@ -1,0 +1,32 @@
+﻿<Window x:Class="Valasztas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Valasztas"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+		<StackPanel Margin="20">
+			<TextBlock Text="Válaszd ki a kedvenc színed: " FontWeight="Bold" Margin="0,0,0,10"/>
+
+			<!-- RadioButton, csak egyet választhatok !-->
+			
+			<RadioButton x:Name="rbRed" Content="Piros" GroupName="Colors"/>
+			<RadioButton x:Name="rbGreen" Content="Zöld" GroupName="Colors"/>
+			<RadioButton x:Name="rbBlue" Content="Kék" GroupName="Colors"/>
+			
+			<Label/>
+			<TextBlock Text="Válaszd ki a kedvenc tevékenységed: " FontWeight="Bold" Margin="0,20,0,10"/>
+			<!-- Checkbox, többet is kiválaszthatok egyszerre !-->
+			
+			<CheckBox x:Name="cbReading" Content="Olvasás" />
+			<CheckBox x:Name="cbSport" Content="Sportolás" />
+			<CheckBox x:Name="cbMusic" Content="Zene" />
+
+			<Button x:Name="btn_eredmeny" Content="Mutasd az eredményt!" Margin="0,20,0,10" Click="btn_eredmeny_Click" FontWeight="Bold"/>
+			<TextBlock x:Name="txt_eredmeny" FontSize="16"/>
+		</StackPanel>
+		
+    </Grid>
+</Window>
